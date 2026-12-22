@@ -1,5 +1,7 @@
 # AI Engineering 學習紀錄
 
+[English](README.en.md)
+
 跟著 [AI Engineering from Scratch](https://github.com/rohitg00/ai-engineering-from-scratch) 課程寫的筆記和練習。
 
 ## 內容
