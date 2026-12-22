@@ -11,4 +11,4 @@
 - `02-ml-fundamentals`：還沒開始
 - `NOTES_INDEX.md`：14 課筆記的索引
 
-`reference.py` 取自課程（MIT 授權，https://github.com/rohitg00/ai-engineering-from-scratch），裡面的註解是我自己讀的時候加的。授權全文在 `LICENSE-course`。
+`reference.py` 取自課程（MIT 授權，https://github.com/rohitg00/ai-engineering-from-scratch）。授權全文在 `LICENSE-course`。
